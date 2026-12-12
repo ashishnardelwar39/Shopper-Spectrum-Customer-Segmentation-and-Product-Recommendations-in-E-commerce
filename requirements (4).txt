@@ -1,7 +1,6 @@
-pandas
-numpy
-scipy
-scikit-learn
-matplotlib==3.11.2
-seaborn
 streamlit
+matplotlib
+seaborn
+numpy
+pandas
+scikit-learn
