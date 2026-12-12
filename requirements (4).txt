@@ -2,6 +2,6 @@ pandas
 numpy
 scipy
 scikit-learn
-matplotlib
+matplotlib==3.11.2
 seaborn
 streamlit
